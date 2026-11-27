@@ -16,8 +16,9 @@
     .glitch-char { color: #000; font-weight: 400; opacity: 1; }
     .floating-ascii-box { position: fixed; left: 0; top: 0; margin: 0; padding: 0; font-family: "Courier New", Courier, monospace; font-size: clamp(10px, 1.8vw, 18px); line-height: 1; white-space: pre; color: #000; pointer-events: none; user-select: none; z-index: 50; transform: translate3d(0, 0, 0); will-change: transform; }
     .content { width: min(94vw, 1080px); margin: 0 auto; text-align: left; transform: translateX(110px); }
-    .intro { margin-bottom: 40px; }
-    .intro p, .past-experience li { white-space: nowrap; }
+    .intro { margin-bottom: 40px; text-align: center; }
+    .intro h1 { max-width: 64ch; margin-left: auto; margin-right: auto; text-wrap: balance; }
+    .past-experience li { white-space: nowrap; }
     .ideas ul { max-width: 93ch; }
     h1 { font-size: 1rem; font-weight: 400; margin: 0 0 16px; }
     h2 { font-size: 1rem; font-weight: 400; margin: 40px 0 14px; }
@@ -31,8 +32,9 @@
     .x-target.glitching::before { transform: translate(-1px, -1px); clip-path: inset(0 0 45% 0); }
     .x-target.glitching::after { transform: translate(1px, 1px); clip-path: inset(55% 0 0 0); }
     @keyframes x-glitch { 0% { transform: translate(0, 0) skew(0deg); } 25% { transform: translate(-1px, 1px) skew(-8deg); } 50% { transform: translate(1px, -1px) skew(6deg); } 75% { transform: translate(-1px, 0) skew(3deg); } 100% { transform: translate(0, 0) skew(0deg); } }
+    @media (min-width: 1181px) { .intro { transform: translateX(-110px); } }
     @media (max-width: 1180px) { .content { transform: none; } }
-    @media (max-width: 900px) { .intro h1, .intro p, .past-experience li { white-space: normal; } .ideas ul { max-width: none; } }
+    @media (max-width: 900px) { .past-experience li { white-space: normal; } .ideas ul { max-width: none; } }
     @media (max-width: 560px) { .page { padding-top: 28px; } .console { padding: 18px; } .glitch-text { white-space: normal; text-align: center; } }
   </style>
 </head>
@@ -41,7 +43,7 @@
     <section class="hero" aria-label="Animated console"><div class="console"><div id="glitch-title" class="glitch-text"></div></div></section>
     <section class="content">
       <section class="intro" aria-label="Presentation">
-        <h1>I'm Nelson, a cybersecurity specialist with 10 years of combined experience in embedded systems development and cybersecurity.<br>Beyond technology, I have a strong interest in politics and enjoy following current affairs. You can also find me on <a id="x-target" class="x-target" href="https://x.com/nelson_rpp" target="_blank" rel="noopener noreferrer">X</a>.</h1>
+        <h1>I'm Nelson, a cybersecurity specialist with 10 years of combined experience in embedded systems development and cybersecurity. Beyond technology, I have a strong interest in politics and enjoy following current affairs. You can also find me on <a id="x-target" class="x-target" href="https://x.com/nelson_rpp" target="_blank" rel="noopener noreferrer">X</a>.</h1>
         <p>I'm currently a cyber security specialist at Diconium, a Volkswagen company. <strong>#safetycritical</strong></p>
       </section>
       <section class="past-experience" aria-label="Past experience">
